@@ -1,0 +1,24 @@
+{
+  "name": "themashiro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.165",
+    "@nuxt/icon": "^2.6.5",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "typescript": "^5.9.0"
+  }
+}
